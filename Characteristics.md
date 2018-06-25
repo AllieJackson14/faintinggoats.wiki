@@ -8,3 +8,11 @@
 <p>Classified as a meat goat as opposed to a dairy goat, it can be raised for chevon (goat meat).[6] This breed is listed as threatened by The Livestock Conservancy, so the fainting goat is not used as often for chevon as other meat goat breeds; its rarity makes the live goat more valuable.[6] The main reasons known for continuing to breed these goats has been for the observation of this behaviour as well as their ability to be kept in minimally fenced farms due to their lack of desire to jump over anything over 0.5m.[1] Their size makes them easier to care for during chores such as foot trimming and administering medication. Smaller specimens of fainting goats are frequently kept as pets.</p>
 
 <p>Besides the myotonia, another distinguishing feature of the fainting goat is its prominently set eyes. The eyes protrude from the eye sockets, as opposed to recessed eyes seen in other breeds. The profile is straight as opposed to the convex or "roman" profile.</p>
+
+## Contents
+1. Home
+2. [Characteristics](https://github.com/AllieJackson14/faintinggoats/wiki/Characteristics)
+3. [Cause of "fainting" and additional information](https://github.com/AllieJackson14/faintinggoats/wiki/Causes-of-%22fainting%22)
+4. History
+5. Society and culture
+6. References
