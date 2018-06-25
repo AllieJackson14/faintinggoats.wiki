@@ -9,6 +9,7 @@
 
 <p>Besides the myotonia, another distinguishing feature of the fainting goat is its prominently set eyes. The eyes protrude from the eye sockets, as opposed to recessed eyes seen in other breeds. The profile is straight as opposed to the convex or "roman" profile.</p>
 
+
 ***
 <h3>Contents</h3>
 
