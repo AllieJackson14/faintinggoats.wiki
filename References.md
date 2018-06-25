@@ -15,3 +15,15 @@
 <p>Kazek, K (2011). "The tale of the bulgy-eyed fainting goats". Forgotten tales of Tennessee. Charleston, SC: History Press. ISBN 9781625841483.</p>
 <p>Rüdel, R (2000). "Muscle chloride channelopathies: myotonia congenita". In Lehmann-Horn, Frank; Jurkat-Rott, Karin. Channelopathies. Burlington: Elsevier. pp. 44–46. ISBN 9780080528854.</p>
 <p>"Do Fainting Goats Really Exist?". Discovery. 11 April 2012. Retrieved 2017-08-20.</p>
+
+
+***
+<h3>Contents</h3>
+
+
+1. [Home](https://github.com/AllieJackson14/faintinggoats/wiki)
+2. [Characteristics](https://github.com/AllieJackson14/faintinggoats/wiki/Characteristics)
+3. [Cause of "fainting" and additional information](https://github.com/AllieJackson14/faintinggoats/wiki/Causes-of-%22fainting%22)
+4. [History](https://github.com/AllieJackson14/faintinggoats/wiki/History)
+5. [Society and Culture](https://github.com/AllieJackson14/faintinggoats/wiki/Society-and-Culture)
+6. [References](https://github.com/AllieJackson14/faintinggoats/wiki/References)
