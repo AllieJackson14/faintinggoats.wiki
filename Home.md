@@ -12,6 +12,3 @@
 3. History
 4. Society and culture
 5. References
-
-
-***
