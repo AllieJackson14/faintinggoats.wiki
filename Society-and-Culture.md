@@ -4,6 +4,7 @@
 
 <p>The existence of the fainting goat was investigated on the U.S. television show MythBusters.[16]</p>
 
+![Goat Kid](http://img.youtube.com/vi/QL6Ws4i07is/0.jpg)
 
 ***
 <h3>Contents</h3>
