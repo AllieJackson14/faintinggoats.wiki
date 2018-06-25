@@ -10,3 +10,14 @@
 <p>Observations were made regarding the development of myotonia congenita in kids. It was observed that there were no abnormalities in percussion responses or stiffness during the first 14 days of a newborn goat’s life.[1] The first percussion responses were observed during days 18-143, and the stiffening and/or falling begins to occur during days 20-173.[1]</p>
 
 <p>Previous studies have reported that taurine, an amino sulphonic acid, when given to myotonic patients can reduce the symptoms of the condition. However, it has been shown that it does not antagonize the condition, nor prevent it.[13]</p>
+
+***
+<h3>Contents</h3>
+
+
+1. [Home](https://github.com/AllieJackson14/faintinggoats/wiki)
+2. [Characteristics](https://github.com/AllieJackson14/faintinggoats/wiki/Characteristics)
+3. [Cause of "fainting" and additional information](https://github.com/AllieJackson14/faintinggoats/wiki/Causes-of-%22fainting%22)
+4. [History](https://github.com/AllieJackson14/faintinggoats/wiki/History)
+5. [Society and Culture](https://github.com/AllieJackson14/faintinggoats/wiki/Society-and-Culture)
+6. [References](https://github.com/AllieJackson14/faintinggoats/wiki/References)
