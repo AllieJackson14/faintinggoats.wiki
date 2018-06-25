@@ -5,6 +5,7 @@
 
 <p>The experiments of Brown and Harvey in 1939 with the myotonic goat made a major contribution to the understanding of the physiological basis of this condition and influenced many other theories of myotonia and its causes.[1]</p>
 
+![Fainted Goat](https://i.ytimg.com/vi/YI4hzzepEcI/maxresdefault.jpg)
 
 ***
 <h3>Contents</h3>
