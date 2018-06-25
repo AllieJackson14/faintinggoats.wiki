@@ -15,5 +15,5 @@
 2. [Characteristics](https://github.com/AllieJackson14/faintinggoats/wiki/Characteristics)
 3. [Cause of "fainting" and additional information](https://github.com/AllieJackson14/faintinggoats/wiki/Causes-of-%22fainting%22)
 4. History
-5. Society and culture
+5. [Society and Culture](https://github.com/AllieJackson14/faintinggoats/wiki/Society-and-Culture)
 6. References
