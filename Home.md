@@ -1,5 +1,4 @@
-# The Fainting Goat
-
+<h1>The Fainting Goat</h1>
 
 ***
 
@@ -16,4 +15,4 @@
 3. [Cause of "fainting" and additional information](https://github.com/AllieJackson14/faintinggoats/wiki/Causes-of-%22fainting%22)
 4. [History](https://github.com/AllieJackson14/faintinggoats/wiki/History)
 5. [Society and Culture](https://github.com/AllieJackson14/faintinggoats/wiki/Society-and-Culture)
-6. References
+6. [References](https://github.com/AllieJackson14/faintinggoats/wiki/References)
