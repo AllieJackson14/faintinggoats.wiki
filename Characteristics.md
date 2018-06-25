@@ -9,10 +9,13 @@
 
 <p>Besides the myotonia, another distinguishing feature of the fainting goat is its prominently set eyes. The eyes protrude from the eye sockets, as opposed to recessed eyes seen in other breeds. The profile is straight as opposed to the convex or "roman" profile.</p>
 
-## Contents
-1. Home
+***
+<h3>Contents</h3>
+
+
+1. [Home](https://github.com/AllieJackson14/faintinggoats/wiki)
 2. [Characteristics](https://github.com/AllieJackson14/faintinggoats/wiki/Characteristics)
 3. [Cause of "fainting" and additional information](https://github.com/AllieJackson14/faintinggoats/wiki/Causes-of-%22fainting%22)
-4. History
-5. Society and culture
-6. References
+4. [History](https://github.com/AllieJackson14/faintinggoats/wiki/History)
+5. [Society and Culture](https://github.com/AllieJackson14/faintinggoats/wiki/Society-and-Culture)
+6. [References](https://github.com/AllieJackson14/faintinggoats/wiki/References)
