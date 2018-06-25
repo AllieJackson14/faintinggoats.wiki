@@ -8,7 +8,7 @@
 
 ## Contents
 1. Characteristics
-2. Cause of "fainting" and additional information
+2. [Cause of "fainting" and additional information](https://github.com/AllieJackson14/faintinggoats/wiki/Causes-of-%22fainting%22)
 3. History
 4. Society and culture
 5. References
